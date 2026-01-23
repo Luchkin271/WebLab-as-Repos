@@ -1,36 +1,319 @@
+<!-- contacts.html -->
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<title>Контакты — DNS</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты — DNS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-container {
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #0054a6;
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+        
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .checkbox-group input[type="checkbox"] {
+            margin-right: 10px;
+            margin-top: 3px;
+        }
+        
+        .checkbox-label {
+            font-size: 13px;
+            color: #555;
+            line-height: 1.4;
+        }
+        
+        .checkbox-label a {
+            color: #0054a6;
+            text-decoration: none;
+        }
+        
+        .checkbox-label a:hover {
+            text-decoration: underline;
+        }
+        
+        .required {
+            color: #e30613;
+        }
+        
+        .submit-btn {
+            background-color: #0054a6;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .submit-btn:hover {
+            background-color: #e30613;
+        }
+        
+        .contact-details {
+            margin: 25px 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #e30613;
+        }
+        
+        .contact-item {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-title {
+            color: #0054a6;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .map-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #eee;
+            border-radius: 5px;
+            margin: 20px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #666;
+        }
+    </style>
 </head>
 <body>
 <table class="page" cellspacing="0" cellpadding="0">
-<tr><td colspan="3" class="topmenu">
-<ul>
-<li><a href="index.html">Главная</a></li>
-<li><a href="catalog.html">Каталог</a></li>
-<li><a href="contacts.html">Контакты</a></li>
-</ul>
-<hr>
-</td></tr>
-<tr class="main-row">
-<td class="center-col" colspan="3">
-<h1>Напишите нам</h1>
-<form>
-<p>Ваше имя: <input type="text" name="name"></p>
-<p>Email: <input type="email" name="email"></p>
-<p>Тема сообщения: <input type="text" name="topic"></p>
-<p>Ваше сообщение:<br>
-<textarea name="message" rows="6" cols="40"></textarea></p>
-<p><input type="submit" value="Отправить"></p>
-</form>
-<h2>Адрес</h2>
-<p>г. Москва, ул. Примерная, 15<br>Тел.: +7 (800) 777‑77‑77</p>
-<hr>
-<p>© Все права защищены</p>
-</td></tr>
+
+    <!-- HEADER -->
+    <tr class="header-row">
+        <td colspan="3">
+            <table class="header-inner" cellspacing="0" cellpadding="0">
+                <tr>
+                    <td class="logo"><img src="Asset/DNS_logo.jpg" style="width: 60px; margin-left: 10px"></td>
+                    <td class="title">DNS — Контакты компании</td>
+                    <td class="login">
+                        <form action="#" class="login-form">
+                            <input type="text" placeholder="Логин"><br>
+                            <input type="password" placeholder="Пароль"><br>
+                            <input type="submit" value="Войти"> <a href="#">Регистрация</a>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+        </td>
+    </tr>
+
+    <!-- TOP MENU -->
+    <tr>
+        <td colspan="3" class="topmenu">
+            <a href="index.html">Главная</a>
+            <a href="info.html">О нас</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="contacts.html">Контакты</a>
+        </td>
+    </tr>
+
+    <!-- LAYOUT MAIN -->
+    <tr class="main-row">
+
+        <!-- LEFT MENU -->
+        <td class="left-col">
+            <ul class="side-nav">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="info.html">О нас</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </td>
+
+        <!-- CONTENT -->
+        <td class="center-col">
+            <h1>Свяжитесь с нами</h1>
+            
+            <div class="contact-details">
+                <h2>Контактная информация</h2>
+                <div class="contact-item">
+                    <div class="contact-title">📍 Адрес главного офиса:</div>
+                    <p>г. Москва, ул. Примерная, 15<br>Бизнес-центр "ТехноПарк", офис 305</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-title">📞 Телефоны:</div>
+                    <p>Единая справочная служба: <strong>+7 (800) 777‑77‑77</strong> (бесплатно по России)<br>
+                    Для юридических лиц: <strong>+7 (495) 123‑45‑67</strong><br>
+                    Факс: <strong>+7 (495) 123‑45‑68</strong></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-title">✉️ Электронная почта:</div>
+                    <p>Общие вопросы: <strong>info@dns-group.ru</strong><br>
+                    Техническая поддержка: <strong>support@dns-group.ru</strong><br>
+                    Сотрудничество: <strong>partners@dns-group.ru</strong></p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-title">🕒 Часы работы:</div>
+                    <p>Пн-Пт: 9:00 - 21:00<br>
+                    Сб-Вс: 10:00 - 20:00<br>
+                    Без перерывов и выходных</p>
+                </div>
+            </div>
+            
+            <h2>Форма обратной связи</h2>
+            <div class="form-container">
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Ваше имя <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email адрес <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Номер телефона</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="topic">Тема сообщения <span class="required">*</span></label>
+                        <select id="topic" name="topic" required>
+                            <option value="">Выберите тему</option>
+                            <option value="order">Вопрос по заказу</option>
+                            <option value="product">Консультация по товару</option>
+                            <option value="warranty">Гарантийное обслуживание</option>
+                            <option value="cooperation">Сотрудничество</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Ваше сообщение <span class="required">*</span></label>
+                        <textarea id="message" name="message" placeholder="Опишите ваш вопрос или предложение..." required></textarea>
+                    </div>
+                    
+                    <!-- ГАЛОЧКА СОГЛАСИЯ С ПОЛИТИКОЙ КОНФИДЕНЦИАЛЬНОСТИ -->
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="privacy" name="privacy" required>
+                        <label for="privacy" class="checkbox-label">
+                            <strong>Я согласен(на) с <a href="#" target="_blank">Политикой конфиденциальности</a> 
+                            и даю согласие на обработку моих персональных данных</strong> в соответствии с Федеральным законом 
+                            № 152-ФЗ "О персональных данных". Подтверждаю, что ознакомлен(а) с условиями обработки 
+                            персональных данных и принимаю их.<span class="required"> *</span>
+                        </label>
+                    </div>
+                    
+                    <!-- ДОПОЛНИТЕЛЬНАЯ ГАЛОЧКА ДЛЯ РАССЫЛКИ -->
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter" class="checkbox-label">
+                            Я хочу получать информацию о новых поступлениях, акциях и специальных предложениях 
+                            от компании DNS на указанный email адрес
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Отправить сообщение</button>
+                    <p style="font-size: 12px; color: #666; margin-top: 10px;">
+                        <span class="required">*</span> — обязательные для заполнения поля
+                    </p>
+                </form>
+            </div>
+            
+            <hr>
+            <p style="text-align:center; font-size:14px;">© Все права защищены</p>
+        </td>
+ 
+        <!-- RIGHT COLUMN -->
+        <td class="right-col">
+            <div class="search-box">
+                <h3>ПОИСК</h3>
+                <form>
+                    <input type="text"><br>
+                    <input type="submit" value="искать">
+                </form>
+            </div>
+            
+            <div style="margin-top: 20px; padding: 15px; background-color: #f8f9fa; border-radius: 5px;">
+                <h3 style="margin-top: 0; color: #0054a6;">Наши партнеры</h3>
+                <div style="text-align: center;">
+                    <a href="https://applegod.ru/" target="_blank">
+                        <img src="Asset/Apple.jpg" alt="Apple" style="width: 120px; margin: 10px;">
+                    </a><br>
+                    <a href="https://galaxystore.ru/" target="_blank">
+                        <img src="Asset/Samsung.png" alt="Samsung" style="width: 120px; margin: 10px;">
+                    </a>
+                </div>
+            </div>
+            
+            <div style="margin-top: 20px; padding: 15px; background-color: #fff8e1; border-radius: 5px; border-left: 3px solid #ffa000;">
+                <h4 style="margin-top: 0; color: #e30613;">Важно!</h4>
+                <p style="font-size: 13px;">При обращении в службу поддержки имейте под рукой:</p>
+                <ul style="font-size: 12px; padding-left: 20px;">
+                    <li>Номер заказа (если есть)</li>
+                    <li>Модель товара</li>
+                    <li>Дату покупки</li>
+                    <li>Контактные данные</li>
+                </ul>
+            </div>
+        </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="3" class="footer">
+            <div style="padding:8px 20px; text-align:center; font-size:14px;">
+                © DNS 2025 — Все права защищены<br>
+            </div>
+        </td>
+    </tr>
 </table>
 </body>
 </html>

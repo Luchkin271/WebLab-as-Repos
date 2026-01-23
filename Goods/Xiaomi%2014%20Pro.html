@@ -1,0 +1,556 @@
+<!-- Goods/product-xiaomi-14.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Xiaomi 14 Pro — DNS</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .product-gallery {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .product-main-image {
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .product-thumbnails {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .thumbnail:hover {
+            border-color: #0054a6;
+        }
+        
+        .product-info {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .product-title {
+            color: #0054a6;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .product-rating {
+            margin-bottom: 20px;
+            color: #ffa000;
+            font-size: 18px;
+        }
+        
+        .product-price {
+            color: #e30613;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .product-description {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        
+        .product-actions {
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .buy-button {
+            background-color: #e30613;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .buy-button:hover {
+            background-color: #c90511;
+        }
+        
+        .cart-button {
+            background-color: #0054a6;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+        }
+        
+        .cart-button:hover {
+            background-color: #00478c;
+        }
+        
+        .specifications {
+            margin-top: 40px;
+        }
+        
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .specs-table th {
+            background-color: #f0f0f0;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            width: 30%;
+        }
+        
+        .specs-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+        
+        .specs-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .features-list {
+            columns: 2;
+            column-gap: 40px;
+            margin: 20px 0;
+        }
+        
+        .features-list li {
+            margin-bottom: 10px;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #0054a6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .availability {
+            background-color: #e8f5e8;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .warranty {
+            background-color: #e8f4fd;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .color-section {
+            margin: 15px 0;
+        }
+        
+        .color-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .color-options {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        
+        .color-option {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .color-circle {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 2px solid #ddd;
+            margin-bottom: 5px;
+        }
+        
+        .color-circle.selected {
+            border-color: #ff6700;
+            box-shadow: 0 0 0 2px rgba(255, 103, 0, 0.3);
+        }
+        
+        .color-name {
+            font-size: 11px;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .features-list {
+                columns: 1;
+            }
+            
+            .product-actions {
+                flex-direction: column;
+            }
+            
+            .buy-button, .cart-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+<table class="page" cellspacing="0" cellpadding="0">
+
+    <!-- HEADER -->
+    <tr class="header-row">
+        <td colspan="3">
+            <table class="header-inner" cellspacing="0" cellpadding="0">
+                <tr>
+                    <td class="logo"><img src="../Asset/DNS_logo.jpg" style="width: 60px; margin-left: 10px"></td>
+                    <td class="title">Xiaomi 14 Pro — DNS</td>
+                    <td class="login">
+                        <form action="#" class="login-form">
+                            <input type="text" placeholder="Логин"><br>
+                            <input type="password" placeholder="Пароль"><br>
+                            <input type="submit" value="Войти"> <a href="#">Регистрация</a>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+        </td>
+    </tr>
+
+    <!-- TOP MENU -->
+    <tr>
+        <td colspan="3" class="topmenu">
+            <a href="../index.html">Главная</a>
+            <a href="../info.html">О нас</a>
+            <a href="../catalog.html">Каталог</a>
+            <a href="../contacts.html">Контакты</a>
+        </td>
+    </tr>
+
+    <!-- LAYOUT MAIN -->
+    <tr class="main-row">
+
+        <!-- LEFT MENU -->
+        <td class="left-col">
+            <ul class="side-nav">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="../info.html">О нас</a></li>
+                <li><a href="../catalog.html">Каталог</a></li>
+                <li><a href="../contacts.html">Контакты</a></li>
+            </ul>
+        </td>
+
+        <!-- CONTENT -->
+        <td class="center-col">
+            <a href="../catalog.html" class="back-link">← Назад в каталог</a>
+            
+            <div class="product-container">
+                <div class="product-gallery">
+                    <img src="../Asset/Xiaomi%2014%20Pro.jpg" alt="Xiaomi 14 Pro" class="product-main-image">
+                    <div class="product-thumbnails">
+                        <img src="../Asset/Xiaomi%2014%20Pro.jpg" alt="Xiaomi 14 Pro вид спереди" class="thumbnail">
+                    </div>
+                </div>
+                
+                <div class="product-info">
+                    <h1 class="product-title">Xiaomi 14 Pro</h1>
+                    <div class="product-rating">★★★★☆ 4.7 (743 отзыва)</div>
+                    
+                    <div class="availability">
+                        <strong>✅ В наличии</strong> — Доставка завтра или самовывоз сегодня
+                    </div>
+                    
+                    <div class="product-price">79 990 ₽</div>
+                    
+                    <div class="warranty">
+                        <strong>Гарантия 18 месяцев</strong> — Официальная гарантия Xiaomi в России
+                    </div>
+                    
+                    <div class="product-description">
+                        Xiaomi 14 Pro — флагманский смартфон с камерой Leica Summilux, 
+                        процессором Snapdragon 8 Gen 3 и сверхбыстрой зарядкой 120 Вт. 
+                        Изогнутый экран из драгоценного стекла и премиальная сборка.
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="buy-button">Купить сейчас</button>
+                        <button class="cart-button">Добавить в корзину</button>
+                    </div>
+                    
+                    <h3>Ключевые особенности:</h3>
+                    <ul class="features-list">
+                        <li>Тройная камера Leica Summilux 50 МП</li>
+                        <li>Процессор Snapdragon 8 Gen 3</li>
+                        <li>Сверхбыстрая зарядка 120 Вт</li>
+                        <li>Беспроводная зарядка 50 Вт</li>
+                        <li>Изогнутый AMOLED экран 6.73"</li>
+                        <li>Защита IP68 от воды и пыли</li>
+                        <li>Стереодинамики с Dolby Atmos</li>
+                        <li>Аккумулятор 4880 мАч</li>
+                        <li>Оперативная память 12/16 ГБ LPDDR5X</li>
+                        <li>Встроенная память 256/512 ГБ UFS 4.0</li>
+                        <li>Оптическая стабилизация OIS+</li>
+                        <li>Система охлаждения Loop LiquidCool</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="specifications">
+                <h2>Технические характеристики Xiaomi 14 Pro</h2>
+                
+                <table class="specs-table">
+                    <tr>
+                        <th>Основные параметры</th>
+                        <td>
+                            <strong>Модель:</strong> 23116PN5BC<br>
+                            <strong>Дата выпуска:</strong> 2023<br>
+                            <strong>Операционная система:</strong> HyperOS на базе Android 14<br>
+                            <strong>Гарантия:</strong> 18 месяцев<br>
+                            <strong>Вес:</strong> 223 грамма<br>
+                            <strong>Размеры:</strong> 161.4 × 75.3 × 8.5 мм<br>
+                            <strong>Защита:</strong> IP68 (водо- и пыленепроницаемость)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Экран</th>
+                        <td>
+                            <strong>Тип:</strong> LTPO AMOLED, 1-120 Гц<br>
+                            <strong>Диагональ:</strong> 6.73 дюйма<br>
+                            <strong>Разрешение:</strong> 3200 × 1440 пикселей (2K+)<br>
+                            <strong>Плотность пикселей:</strong> 522 ppi<br>
+                            <strong>Яркость:</strong> 3000 нит (пиковая)<br>
+                            <strong>Цветовой охват:</strong> 100% DCI-P3<br>
+                            <strong>Защитное стекло:</strong> Xiaomi Dragon Crystal Glass<br>
+                            <strong>Особенности:</strong> HDR10+, Dolby Vision, 12-битная глубина цвета
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Процессор и память</th>
+                        <td>
+                            <strong>Процессор:</strong> Qualcomm Snapdragon 8 Gen 3<br>
+                            <strong>Техпроцесс:</strong> 4 нм<br>
+                            <strong>Конфигурация ядер:</strong> 1×3.3 ГГц + 3×3.2 ГГц + 2×3.0 ГГц + 2×2.3 ГГц<br>
+                            <strong>Графический ускоритель:</strong> Adreno 750<br>
+                            <strong>Оперативная память:</strong> 12 ГБ/16 ГБ LPDDR5X<br>
+                            <strong>Встроенная память:</strong> 256 ГБ/512 ГБ/1 ТБ UFS 4.0<br>
+                            <strong>Дополнительно:</strong> технология расширения памяти до 8 ГБ
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Камеры (система Leica)</th>
+                        <td>
+                            <strong>Основная камера:</strong> 50 МП, f/1.4-f/4.0, OIS, Leica Summilux<br>
+                            <strong>Сверхширокоугольная:</strong> 50 МП, f/2.2, 115°<br>
+                            <strong>Телефото:</strong> 50 МП, f/2.0, OIS, 3.2x оптический зум<br>
+                            <strong>Фронтальная камера:</strong> 32 МП, f/2.0<br>
+                            <strong>Особенности камер:</strong> Leica Authentic & Leica Vibrant, Vario-Summilux объектив<br>
+                            <strong>Видеосъемка:</strong> 8K@24fps, 4K@60fps, Dolby Vision HDR<br>
+                            <strong>Оптический зум:</strong> 3.2x<br>
+                            <strong>Цифровой зум:</strong> до 60x
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Аккумулятор и зарядка</th>
+                        <td>
+                            <strong>Емкость:</strong> 4880 мАч<br>
+                            <strong>Тип:</strong> литий-полимерный<br>
+                            <strong>Проводная зарядка:</strong> 120 Вт HyperCharge (100% за 18 минут)<br>
+                            <strong>Беспроводная зарядка:</strong> 50 Вт<br>
+                            <strong>Обратная беспроводная зарядка:</strong> 10 Вт<br>
+                            <strong>Адаптер в комплекте:</strong> Да, 120 Вт GaN<br>
+                            <strong>Время работы:</strong> до 1.37 дня (стандартное использование)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Связь и сети</th>
+                        <td>
+                            <strong>Сети:</strong> 5G, 4G LTE, 3G, 2G<br>
+                            <strong>Wi-Fi:</strong> Wi-Fi 7, Wi-Fi 6E, Wi-Fi Direct<br>
+                            <strong>Bluetooth:</strong> 5.4 с поддержкой LE Audio и LC3<br>
+                            <strong>Навигация:</strong> GPS (L1+L5), ГЛОНАСС, Galileo, BeiDou<br>
+                            <strong>NFC:</strong> Да<br>
+                            <strong>Инфракрасный порт:</strong> Да<br>
+                            <strong>Сканер отпечатков:</strong> оптический, под экраном<br>
+                            <strong>Сим-карты:</strong> Dual SIM (nano-SIM + nano-SIM)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Аудио и мультимедиа</th>
+                        <td>
+                            <strong>Динамики:</strong> стерео, настроенные Harman Kardon<br>
+                            <strong>Технологии звука:</strong> Dolby Atmos, Hi-Res Audio<br>
+                            <strong>Аудиокодеки:</strong> aptX Adaptive, LDAC, LHDC<br>
+                            <strong>Вибрация:</strong> линейный мотор X-axis<br>
+                            <strong>Разъем для наушников:</strong> отсутствует (USB-C или Bluetooth)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Дополнительные функции</th>
+                        <td>
+                            <strong>Охлаждение:</strong> Loop LiquidCool 2.0 с площадью 6900 мм²<br>
+                            <strong>Безопасность:</strong> TEE безопасность, защита данных<br>
+                            <strong>Особенности ПО:</strong> HyperOS с ИИ-функциями<br>
+                            <strong>Датчики:</strong> акселерометр, гироскоп, компас, барометр, сенсор освещенности<br>
+                            <strong>Материалы:</strong> алюминиевая рама, стеклянная задняя панель
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Комплектация</th>
+                        <td>
+                            <strong>Стандартная комплектация:</strong><br>
+                            • Смартфон Xiaomi 14 Pro<br>
+                            • Адаптер питания 120 Вт GaN<br>
+                            • Кабель USB Type-C на USB Type-C<br>
+                            • Инструмент для извлечения SIM-лотка<br>
+                            • Защитная пленка на экран (предустановлена)<br>
+                            • Чехол из силикона в коробке<br>
+                            • Руководство пользователя<br>
+                            • Гарантийный талон на 18 месяцев
+                        </td>
+                    </tr>
+                </table>
+                
+                <div class="warranty" style="margin-top: 20px;">
+                    <h4>Условия гарантии и обслуживания</h4>
+                    <p>
+                        <strong>• Гарантийный срок:</strong> 18 месяцев с даты покупки<br>
+                        <strong>• Сервисные центры:</strong> более 80 авторизованных центров по РФ<br>
+                        <strong>• Диагностика:</strong> бесплатная в течение гарантийного периода<br>
+                        <strong>• Обновления ПО:</strong> 4 года обновлений ОС, 5 лет обновлений безопасности<br>
+                        <strong>• Техподдержка:</strong> круглосуточная горячая линия Xiaomi
+                    </p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; padding: 20px; background-color: #f8f9fa; border-radius: 8px;">
+                <h3>Отзывы покупателей</h3>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★★</div>
+                    <strong>Иван, Санкт-Петербург:</strong><br>
+                    "Зарядка 120 Вт — это невероятно! С 0 до 100% за 18 минут. Камеры Leica делают 
+                    потрясающие снимки, особенно в режиме портрета. Сборка на высшем уровне, 
+                    чувствуется премиальность."
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★☆</div>
+                    <strong>Мария, Екатеринбург:</strong><br>
+                    "Пользуюсь месяц. Экран шикарный — яркий и плавный. Производительность 
+                    на высоте, все летает. Единственное — довольно тяжелый, но к этому привыкаешь. 
+                    Зарядка действительно очень быстрая."
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★★</div>
+                    <strong>Денис, Москва:</strong><br>
+                    "Перешел с iPhone. Впечатлен! HyperOS оказался очень удобным. Камера не 
+                    уступает Apple, а в некоторых моментах даже лучше. Зарядка в комплекте — 
+                    огромный плюс. Рекомендую!"
+                </div>
+            </div>
+            
+            <hr>
+            <p style="text-align:center; font-size:14px; color:#666;">
+                Официальный продукт Xiaomi. Гарантия 18 месяцев. Цена действительна на 20.11.2024<br>
+                Телефон поддержки: 8-800-250-00-00 (звонок бесплатный)
+            </p>
+        </td>
+
+        <!-- RIGHT COLUMN -->
+        <td class="right-col">
+            <div class="search-box">
+                <h3>ПОИСК</h3>
+                <form>
+                    <input type="text"><br>
+                    <input type="submit" value="искать">
+                </form>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#f8f9fa; border-radius:5px;">
+                <h4 style="margin-top:0; color:#0054a6;">Похожие товары</h4>
+                <div style="margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid #ddd;">
+                    <strong><a href="Apple%2520iPhone%252015%2520128GB.html" style="color: #0054a6; text-decoration: none;">Apple iPhone 15</a></strong><br>
+                    <span style="font-size: 12px; color: #e30613;">89 990 ₽</span><br>
+                    <span style="font-size: 11px; color: #666;">A16 Bionic, камера 48 МП</span>
+                </div>
+                <div style="margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid #ddd;">
+                    <strong><a href="Samsung%2520Galaxy%2520S24%2520Ultra.html" style="color: #0054a6; text-decoration: none;">Samsung S24 Ultra</a></strong><br>
+                    <span style="font-size: 12px; color: #e30613;">119 990 ₽</span><br>
+                    <span style="font-size: 11px; color: #666;">Камера 200 МП, S-Pen</span>
+                </div>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#fff3cd; border-radius:5px; border-left: 3px solid #ff6700;">
+                <h4 style="margin-top:0; color:#ff6700;">Специальное предложение Xiaomi</h4>
+                <p style="font-size: 14px;">При покупке Xiaomi 14 Pro:</p>
+                <ul style="font-size: 13px; margin-left: 15px; padding-left: 0;">
+                    <li>Скидка 20% на Mi Band 8 Pro</li>
+                    <li>Бесплатный чехол Xiaomi Premium Case</li>
+                    <li>Защитное стекло в подарок</li>
+                    <li>Рассрочка 0% на 12 месяцев</li>
+                    <li>Бесплатная доставка по России</li>
+                </ul>
+                <div style="text-align: center; margin-top: 10px;">
+                    <span style="font-size: 11px; color: #666;">Предложение действует до 25.11.2024</span>
+                </div>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#e8f4fd; border-radius:5px;">
+                <h4 style="margin-top:0; color:#0054a6;">О Xiaomi</h4>
+                <p style="font-size: 13px;">
+                    <strong>Мировой лидер:</strong> 3-е место по продажам смартфонов<br>
+                    <strong>Инновации:</strong> лидер в технологиях быстрой зарядки<br>
+                    <strong>Камеры:</strong> партнерство с Leica с 2022 года<br>
+                    <strong>Экосистема:</strong> более 1000 устройств умного дома
+                </p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="3" class="footer">
+            <div style="padding:8px 20px; text-align:center; font-size:14px;">
+                © DNS 2025 — Все права защищены<br>
+                <a href="../privacy.html" style="color: #fff; text-decoration: none;">Политика конфиденциальности</a>
+            </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

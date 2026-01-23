@@ -1,31 +1,542 @@
+<!-- catalog.html -->
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<title>Каталог — DNS</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог товаров — DNS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Дополнительные стили для каталога */
+        .category {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid #e30613;
+        }
+        
+        .category-title {
+            color: #0054a6;
+            font-size: 24px;
+            margin-bottom: 20px;
+            padding-left: 10px;
+            border-left: 4px solid #e30613;
+        }
+        
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 10px;
+        }
+        
+        .product-title {
+            color: #0054a6;
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 10px;
+            min-height: 50px;
+        }
+        
+        .product-description {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+            min-height: 60px;
+        }
+        
+        .product-specs {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px dashed #ddd;
+        }
+        
+        .spec-item {
+            margin-bottom: 8px;
+            font-size: 13px;
+        }
+        
+        .spec-label {
+            color: #e30613;
+            font-weight: bold;
+        }
+        
+        .price {
+            color: #e30613;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px 0;
+            text-align: center;
+        }
+        
+        .buy-button {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background-color: #0054a6;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #e30613;
+        }
+        
+        .catalog-header {
+            background: linear-gradient(90deg, #0054a6, #e30613);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .filter-section {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border: 1px solid #ddd;
+        }
+        
+        .filter-group {
+            margin-bottom: 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+        }
+    </style>
 </head>
 <body>
 <table class="page" cellspacing="0" cellpadding="0">
-<tr><td colspan="3" class="topmenu">
-<ul>
-<li><a href="index.html">Главная</a></li>
-<li><a href="catalog.html">Каталог</a></li>
-<li><a href="contacts.html">Контакты</a></li>
-</ul>
-<hr>
-</td></tr>
-<tr class="main-row">
-<td class="center-col" colspan="3">
-<h1>Каталог</h1>
-<div class="catalog-items">
-<div class="item"><img src="notebook.jpg" width="120"><br><a href="product_notebook.html">Ноутбук ASUS</a></div>
-<div class="item"><img src="phone.jpg" width="120"><br><a href="product_phone.html">Samsung Galaxy</a></div>
-<div class="item"><img src="tv.jpg" width="120"><br><a href="product_tv.html">Телевизор LG</a></div>
-</div>
-<hr>
-<p>© Все права защищены</p>
-</td></tr>
+
+    <!-- HEADER -->
+    <tr class="header-row">
+        <td colspan="3">
+            <table class="header-inner" cellspacing="0" cellpadding="0">
+                <tr>
+                    <td class="logo"><img src="Asset/DNS_logo.jpg" style="width: 60px; margin-left: 10px"></td>
+                    <td class="title">DNS — Каталог товаров</td>
+                    <td class="login">
+                        <form action="#" class="login-form">
+                            <input type="text" placeholder="Логин"><br>
+                            <input type="password" placeholder="Пароль"><br>
+                            <input type="submit" value="Войти"> <a href="#">Регистрация</a>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+        </td>
+    </tr>
+
+    <!-- TOP MENU -->
+    <tr>
+        <td colspan="3" class="topmenu">
+            <a href="index.html">Главная</a>
+            <a href="info.html">О нас</a>
+            <a href="catalog.html">Каталог</a>
+            <a href="contacts.html">Контакты</a>
+        </td>
+    </tr>
+
+    <!-- LAYOUT MAIN -->
+    <tr class="main-row">
+
+        <!-- LEFT MENU -->
+        <td class="left-col">
+            <ul class="side-nav">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="info.html">О нас</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </td>
+
+        <!-- CONTENT -->
+        <td class="center-col">
+            <div class="catalog-header">
+                <h1 style="color:white; margin:0;">Каталог товаров DNS</h1>
+                <p style="color:white; margin:10px 0 0 0;">Более 50 000 товаров в наличии с гарантией качества</p>
+            </div>
+            
+            <div class="filter-section">
+                <h3 style="margin-top:0; color:#0054a6;">Фильтры товаров</h3>
+                <div class="filter-group">
+                    <strong>Цена:</strong>
+                    <input type="range" min="0" max="100000" value="50000" style="width:80%; margin:0 10px;">
+                    <span>до 50 000 ₽</span>
+                </div>
+                <div class="filter-group">
+                    <strong>Бренд:</strong>
+                    <select style="margin-left:10px; padding:5px;">
+                        <option>Все бренды</option>
+                        <option>Apple</option>
+                        <option>Samsung</option>
+                        <option>Xiaomi</option>
+                        <option>Lenovo</option>
+                        <option>ASUS</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <strong>Наличие:</strong>
+                    <input type="checkbox" id="in-stock" checked>
+                    <label for="in-stock">Только в наличии</label>
+                </div>
+            </div>
+
+            <!-- КАТЕГОРИЯ 1: СМАРТФОНЫ -->
+            <div class="category">
+                <h2 class="category-title">📱 Смартфоны и гаджеты</h2>
+                <div class="products-grid">
+                    
+                    <!-- ТОВАР 1 -->
+                    <a href="Goods/Apple%2520iPhone%252015%2520128GB.html">
+                    <div class="product-card" >
+                        <img src="Asset/Apple%20iPhone%2015%20128GB.jpg" alt="iPhone 15" class="product-image">
+                        <div class="product-title">Apple iPhone 15 128GB</div>
+                        <div class="product-description">Флагманский смартфон с процессором A16 Bionic и камерой 48 Мп</div>
+                        <div class="price">89 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 6.1" Super Retina XDR</div>
+                            <div class="spec-item"><span class="spec-label">Память:</span> 128 GB</div>
+                            <div class="spec-item"><span class="spec-label">Камера:</span> 48+12 Мп</div>
+                            <div class="spec-item"><span class="spec-label">Батарея:</span> 3349 mAh</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 2 -->
+                    <a href="Goods/Samsung%2520Galaxy%2520S24%2520Ultra.html">
+                    <div class="product-card">
+                        <img src="Asset/Samsung%20Galaxy%20S24%20Ultra.jpg" alt="Samsung Galaxy S24" class="product-image">
+                        <div class="product-title">Samsung Galaxy S24 Ultra</div>
+                        <div class="product-description">Мощный Android-смартфон с S-Pen и камерой 200 Мп</div>
+                        <div class="price">119 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 6.8" Dynamic AMOLED 2X</div>
+                            <div class="spec-item"><span class="spec-label">Память:</span> 256 GB</div>
+                            <div class="spec-item"><span class="spec-label">Камера:</span> 200+50+12+10 Мп</div>
+                            <div class="spec-item"><span class="spec-label">Процессор:</span> Snapdragon 8 Gen 3</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 3 -->
+                    <a href="Goods/Xiaomi%252014%2520Pro.html">
+                    <div class="product-card">
+                        <img src="Asset/Xiaomi%2014%20Pro.jpg" alt="Xiaomi 14" class="product-image">
+                        <div class="product-title">Xiaomi 14 Pro</div>
+                        <div class="product-description">Флагман Xiaomi с камерой Leica и быстрой зарядкой 120Вт</div>
+                        <div class="price">79 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 6.73" LTPO AMOLED</div>
+                            <div class="spec-item"><span class="spec-label">Память:</span> 512 GB</div>
+                            <div class="spec-item"><span class="spec-label">Камера:</span> 50+50+50 Мп (Leica)</div>
+                            <div class="spec-item"><span class="spec-label">Зарядка:</span> 120Вт</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 4 -->
+                    <a href="Goods/Google%2520Pixel%25208%2520Pro.html">
+                    <div class="product-card">
+                        <img src="Asset/Google%20Pixel%208%20Pro.jpg" alt="Google Pixel 8" class="product-image">
+                        <div class="product-title">Google Pixel 8 Pro</div>
+                        <div class="product-description">Лучшая камера среди смартфонов с ИИ-обработкой фотографий</div>
+                        <div class="price">94 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 6.7" OLED 120Hz</div>
+                            <div class="spec-item"><span class="spec-label">Память:</span> 256 GB</div>
+                            <div class="spec-item"><span class="spec-label">Камера:</span> 50+48+48 Мп</div>
+                            <div class="spec-item"><span class="spec-label">ОС:</span> Android 14</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- КАТЕГОРИЯ 2: НОУТБУКИ -->
+            <div class="category">
+                <h2 class="category-title">💻 Ноутбуки и компьютеры</h2>
+                <div class="products-grid">
+                    
+                    <!-- ТОВАР 1 -->
+                    <a href="Goods/Apple%2520MacBook%2520Pro%252016%2520M3%2520Max.html">
+                    <div class="product-card">
+                        <img src="Asset/Apple%20MacBook%20Pro%2016%20M3%20Max.jpg" alt="MacBook Pro" class="product-image">
+                        <div class="product-title">Apple MacBook Pro 16" M3 Max</div>
+                        <div class="product-description">Профессиональный ноутбук для дизайнеров и разработчиков</div>
+                        <div class="price">349 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 16.2" Liquid Retina XDR</div>
+                            <div class="spec-item"><span class="spec-label">Процессор:</span> Apple M3 Max</div>
+                            <div class="spec-item"><span class="spec-label">Память:</span> 64 GB / 2 TB SSD</div>
+                            <div class="spec-item"><span class="spec-label">Графика:</span> 40-core GPU</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 2 -->
+                    <a href="Goods/ASUS%2520ROG%2520Strix%2520SCAR%252018.html">
+                    <div class="product-card">
+                        <img src="Asset/ASUS%20ROG%20Strix%20SCAR%2018.png" alt="ASUS ROG" class="product-image">
+                        <div class="product-title">ASUS ROG Strix SCAR 18</div>
+                        <div class="product-description">Игровой ноутбук с RTX 4090 для AAA/игр в 4K</div>
+                        <div class="price">329 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 18" IPS 240Hz</div>
+                            <div class="spec-item"><span class="spec-label">Процессор:</span> Intel Core i9-14900HX</div>
+                            <div class="spec-item"><span class="spec-label">Видеокарта:</span> NVIDIA RTX 4090 16GB</div>
+                            <div class="spec-item"><span class="spec-label">ОЗУ:</span> 32 GB DDR5</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 3 -->
+                    <a href="Goods/Lenovo%2520ThinkPad%2520X1%2520Carbon.html">
+                    <div class="product-card">
+                        <img src="Asset/Lenovo%20ThinkPad%20X1%20Carbon.jpg" alt="Lenovo ThinkPad" class="product-image">
+                        <div class="product-title">Lenovo ThinkPad X1 Carbon</div>
+                        <div class="product-description">Бизнес-ноутбук премиум-класса с ультралегким корпусом</div>
+                        <div class="price">189 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 14" OLED 2.8K</div>
+                            <div class="spec-item"><span class="spec-label">Процессор:</span> Intel Core i7-1365U</div>
+                            <div class="spec-item"><span class="spec-label">Вес:</span> 1.12 кг</div>
+                            <div class="spec-item"><span class="spec-label">Батарея:</span> до 15 часов</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 4 -->
+                    <a href="Goods/Microsoft%2520Surface%2520Laptop%25205.html">
+                    <div class="product-card">
+                        <img src="Asset/Microsoft%20Surface%20Laptop%205.jpg" alt="Microsoft Surface" class="product-image">
+                        <div class="product-title">Microsoft Surface Laptop 5</div>
+                        <div class="product-description">Стильный ноутбук с сенсорным экраном и Windows 11</div>
+                        <div class="price">129 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Экран:</span> 13.5" PixelSense Touch</div>
+                            <div class="spec-item"><span class="spec-label">Процессор:</span> Intel Core i7-1255U</div>
+                            <div class="spec-item"><span class="spec-label">Память:</span> 16 GB / 512 GB SSD</div>
+                            <div class="spec-item"><span class="spec-label">Материал:</span> Алюминий</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- КАТЕГОРИЯ 3: ТЕЛЕВИЗОРЫ -->
+            <div class="category">
+                <h2 class="category-title">📺 Телевизоры и аудиотехника</h2>
+                <div class="products-grid">
+                    
+                    <!-- ТОВАР 1 -->
+                    <a href="Goods/Samsung%2520S95C%252065%2520OLED.html">
+                    <div class="product-card">
+                        <img src="Asset/Samsung%20S95C%2065%20OLED.jpg" alt="Samsung OLED TV" class="product-image">
+                        <div class="product-title">Samsung S95C 65" OLED</div>
+                        <div class="product-description">4K QD-OLED телевизор с квантовыми точками и 144Hz</div>
+                        <div class="price">249 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Диагональ:</span> 65"</div>
+                            <div class="spec-item"><span class="spec-label">Разрешение:</span> 4K UHD</div>
+                            <div class="spec-item"><span class="spec-label">Частота:</span> 144 Hz</div>
+                            <div class="spec-item"><span class="spec-label">Smart TV:</span> Tizen</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 2 -->
+                    <a href="Goods/LG%2520G3%252077%2520OLED%2520evo.html">
+                    <div class="product-card">
+                        <img src="Asset/LG%20G3%2077%20OLED%20evo.jpg" alt="LG OLED TV" class="product-image">
+                        <div class="product-title">LG G3 77" OLED evo</div>
+                        <div class="product-description">OLED с технологией MLA для максимальной яркости</div>
+                        <div class="price">329 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Диагональ:</span> 77"</div>
+                            <div class="spec-item"><span class="spec-label">Технология:</span> OLED evo MLA</div>
+                            <div class="spec-item"><span class="spec-label">Яркость:</span> 2000 нит</div>
+                            <div class="spec-item"><span class="spec-label">Smart TV:</span> webOS</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    
+                    <!-- ТОВАР 3 -->
+                    <a href="Goods/Sonos%2520Arc%2520Soundbar.html">
+                    <div class="product-card">
+                        <img src="Asset/Sonos%20Arc%20Soundbar.jpg" alt="Sonos Soundbar" class="product-image">
+                        <div class="product-title">Sonos Arc Soundbar</div>
+                        <div class="product-description">Премиальная звуковая панель с Dolby Atmos и голосовым управлением</div>
+                        <div class="price">89 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Каналы:</span> 5.0.2 (Dolby Atmos)</div>
+                            <div class="spec-item"><span class="spec-label">Мощность:</span> 450 Вт</div>
+                            <div class="spec-item"><span class="spec-label">Bluetooth:</span> 5.0</div>
+                            <div class="spec-item"><span class="spec-label">Управление:</span> Alexa, Google Assistant</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 4 -->
+                    <a href="Goods/Sony%2520WH-1000XM5.html">
+                    <div class="product-card">
+                        <img src="Asset/Sony%20WH-1000XM5.jpg" alt="Sony Headphones" class="product-image">
+                        <div class="product-title">Sony WH-1000XM5</div>
+                        <div class="product-description">Беспроводные наушники с лучшим в мире шумоподавлением</div>
+                        <div class="price">34 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Тип:</span> Накладные беспроводные</div>
+                            <div class="spec-item"><span class="spec-label">Активное шумоподавление:</span> Да</div>
+                            <div class="spec-item"><span class="spec-label">Батарея:</span> до 30 часов</div>
+                            <div class="spec-item"><span class="spec-label">Вес:</span> 250 г</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- КАТЕГОРИЯ 4: УМНЫЙ ДОМ -->
+            <div class="category">
+                <h2 class="category-title">🏠 Умный дом и гаджеты</h2>
+                <div class="products-grid">
+                    
+                    <!-- ТОВАР 1 -->
+                    <a href="Goods/iRobot%2520Roomba%2520s9+.png.opdownload.html">
+                    <div class="product-card">
+                        <img src="Asset/iRobot%20Roomba%20s9+.png.opdownload" alt="iRobot Roomba" class="product-image">
+                        <div class="product-title">iRobot Roomba s9+</div>
+                        <div class="product-description">Робот-пылесос с самоочисткой и навигацией по карте помещения</div>
+                        <div class="price">89 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Тип уборки:</span> Сухая + влажная</div>
+                            <div class="spec-item"><span class="spec-label">Навигация:</span> iAdapt 3.0 с камерой</div>
+                            <div class="spec-item"><span class="spec-label">Автоочистка:</span> Да (станция)</div>
+                            <div class="spec-item"><span class="spec-label">Управление:</span> приложение, голос</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 2 -->
+                    <a href="Goods/Google%2520Nest%2520Learning%2520Thermostat.html">
+                    <div class="product-card">
+                        <img src="Asset/Google%20Nest%20Learning%20Thermostat.jpg" alt="Google Nest Thermostat" class="product-image">
+                        <div class="product-title">Google Nest Learning Thermostat</div>
+                        <div class="product-description">Умный термостат с ИИ, который изучает ваши привычки</div>
+                        <div class="price">24 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Тип:</span> Программируемый термостат</div>
+                            <div class="spec-item"><span class="spec-label">Экономия энергии:</span> до 15%</div>
+                            <div class="spec-item"><span class="spec-label">Управление:</span> голос, приложение</div>
+                            <div class="spec-item"><span class="spec-label">Экран:</span> цветной LCD</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 3 -->
+                    <a href="Goods/Philips%2520Hue%2520Starter%2520Kit.html">
+                    <div class="product-card">
+                        <img src="Asset/Philips%20Hue%20Starter%20Kit.jpeg" alt="Philips Hue" class="product-image">
+                        <div class="product-title">Philips Hue Starter Kit</div>
+                        <div class="product-description">Набор умного освещения с 3 лампочками и мостом</div>
+                        <div class="price">19 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Лампы:</span> 3 x Color E27</div>
+                            <div class="spec-item"><span class="spec-label">Цвета:</span> 16 млн оттенков</div>
+                            <div class="spec-item"><span class="spec-label">Мощность:</span> 9 Вт (эквив. 60 Вт)</div>
+                            <div class="spec-item"><span class="spec-label">Совместимость:</span> Alexa, Google Home</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                    <!-- ТОВАР 4 -->
+                    <a href="Goods/Ring%2520Video%2520Doorbell%2520Pro%25202.html">
+                    <div class="product-card">
+                        <img src="Asset/Ring%20Video%20Doorbell%20Pro%202.jpg" alt="Ring Doorbell" class="product-image">
+                        <div class="product-title">Ring Video Doorbell Pro 2</div>
+                        <div class="product-description">Умный видеозвонок с 3D-радаром и цветным ночным видением</div>
+                        <div class="price">34 990 ₽</div>
+                        <div class="product-specs">
+                            <div class="spec-item"><span class="spec-label">Разрешение:</span> 1536p HD</div>
+                            <div class="spec-item"><span class="spec-label">Обзор:</span> 150° горизонтальный</div>
+                            <div class="spec-item"><span class="spec-label">3D-радар:</span> Да</div>
+                            <div class="spec-item"><span class="spec-label">Питание:</span> проводное/батарея</div>
+                        </div>
+                        <button class="buy-button">В корзину</button>
+                    </div>
+                    </a>
+                </div>
+            </div>
+
+            <hr>
+            <p style="text-align:center; font-size:14px; color:#666;">
+                Все товары в наличии в магазинах DNS. Цены действительны на 20.11.2024. 
+                <br>Есть вопросы? Звоните: 8-800-250-00-00
+            </p>
+        </td>
+
+        <!-- RIGHT COLUMN -->
+        <td class="right-col">
+            <div class="search-box">
+                <h3>ПОИСК</h3>
+                <form>
+                    <input type="text"><br>
+                    <input type="submit" value="искать">
+                </form>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#f8f9fa; border-radius:5px;">
+                <h4 style="margin-top:0; color:#0054a6;">Советы по выбору</h4>
+                <p><strong>Смартфоны:</strong> Обращайте внимание на процессор, объем ОЗУ и камеру.</p>
+                <p><strong>Ноутбуки:</strong> Для игр важна видеокарта, для работы — автономность.</p>
+                <p><strong>Телевизоры:</strong> Выбирайте OLED для лучшего контраста, QLED для яркости.</p>
+                <p><strong>Умный дом:</strong> Проверьте совместимость с вашей экосистемой.</p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="3" class="footer">
+            <div style="padding:8px 20px; text-align:center; font-size:14px;">© DNS 2025 — Все права защищены</div>
+        </td>
+    </tr>
 </table>
 </body>
 </html>

@@ -1,0 +1,490 @@
+<!-- Goods/Philips%20Hue%20Starter%20Kit.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Philips Hue Starter Kit — DNS</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .product-gallery {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .product-main-image {
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .product-info {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .product-title {
+            color: #0054a6;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .product-rating {
+            margin-bottom: 20px;
+            color: #ffa000;
+            font-size: 18px;
+        }
+        
+        .product-price {
+            color: #e30613;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .product-description {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        
+        .product-actions {
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .buy-button {
+            background-color: #e30613;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .buy-button:hover {
+            background-color: #c90511;
+        }
+        
+        .cart-button {
+            background-color: #0054a6;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+        }
+        
+        .cart-button:hover {
+            background-color: #00478c;
+        }
+        
+        .specifications {
+            margin-top: 40px;
+        }
+        
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .specs-table th {
+            background-color: #f0f0f0;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            width: 30%;
+        }
+        
+        .specs-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+        
+        .specs-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .features-list {
+            columns: 2;
+            column-gap: 40px;
+            margin: 20px 0;
+        }
+        
+        .features-list li {
+            margin-bottom: 10px;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #0054a6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .availability {
+            background-color: #e8f5e8;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .warranty {
+            background-color: #e8f4fd;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .hue-feature {
+            background-color: #000000;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #00a8ff;
+        }
+        
+        @media (max-width: 768px) {
+            .features-list {
+                columns: 1;
+            }
+            
+            .product-actions {
+                flex-direction: column;
+            }
+            
+            .buy-button, .cart-button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+<table class="page" cellspacing="0" cellpadding="0">
+
+    <!-- HEADER -->
+    <tr class="header-row">
+        <td colspan="3">
+            <table class="header-inner" cellspacing="0" cellpadding="0">
+                <tr>
+                    <td class="logo"><img src="../Asset/DNS_logo.jpg" style="width: 60px; margin-left: 10px"></td>
+                    <td class="title">Philips Hue Starter Kit — DNS</td>
+                    <td class="login">
+                        <form action="#" class="login-form">
+                            <input type="text" placeholder="Логин"><br>
+                            <input type="password" placeholder="Пароль"><br>
+                            <input type="submit" value="Войти"> <a href="#">Регистрация</a>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+        </td>
+    </tr>
+
+    <!-- TOP MENU -->
+    <tr>
+        <td colspan="3" class="topmenu">
+            <a href="../index.html">Главная</a>
+            <a href="../info.html">О нас</a>
+            <a href="../catalog.html">Каталог</a>
+            <a href="../contacts.html">Контакты</a>
+        </td>
+    </tr>
+
+    <!-- LAYOUT MAIN -->
+    <tr class="main-row">
+
+        <!-- LEFT MENU -->
+        <td class="left-col">
+            <ul class="side-nav">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="../info.html">О нас</a></li>
+                <li><a href="../catalog.html">Каталог</a></li>
+                <li><a href="../contacts.html">Контакты</a></li>
+            </ul>
+        </td>
+
+        <!-- CONTENT -->
+        <td class="center-col">
+            <a href="../catalog.html" class="back-link">← Назад в каталог</a>
+            
+            <div class="product-container">
+                <div class="product-gallery">
+                    <img src="../Asset/Philips%20Hue%20Starter%20Kit.jpeg" alt="Philips Hue Starter Kit" class="product-main-image">
+                </div>
+                
+                <div class="product-info">
+                    <h1 class="product-title">Philips Hue Starter Kit</h1>
+                    <div class="product-rating">★★★★★ 4.7 (1,124 отзыва)</div>
+                    
+                    <div class="availability">
+                        <strong>✅ В наличии</strong> — Доставка завтра или самовывоз сегодня
+                    </div>
+                    
+                    <div class="product-price">19 990 ₽</div>
+                    
+                    <div class="warranty">
+                        <strong>Гарантия 36 месяцев</strong> — Расширенная гарантия Philips
+                    </div>
+                    
+                    <div class="hue-feature">
+                        <strong>✨ 16 миллионов цветов и белых оттенков</strong><br>
+                        3 цветные лампочки E27 и мост для полного контроля освещения через приложение. Создавайте сцены, расписания и автоматизации.
+                    </div>
+                    
+                    <div class="product-description">
+                        Philips Hue Starter Kit — начальный набор для умного освещения. Включает 3 цветные лампочки E27 и мост Hue Bridge 
+                        для подключения к домашней сети. Управляйте освещением со смартфона, создавайте сцены, настраивайте расписания 
+                        и автоматизации. Совместимость с голосовыми ассистентами и другими устройствами умного дома.
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="buy-button">Купить сейчас</button>
+                        <button class="cart-button">Добавить в корзину</button>
+                    </div>
+                    
+                    <h3>Ключевые особенности:</h3>
+                    <ul class="features-list">
+                        <li>3 цветные лампочки White and Color Ambiance E27</li>
+                        <li>Мост Hue Bridge (требуется для удаленного управления)</li>
+                        <li>16 миллионов цветов и белых оттенков</li>
+                        <li>Управление через приложение Philips Hue</li>
+                        <li>Голосовое управление через Alexa, Google Assistant, Siri</li>
+                        <li>Создание сцен освещения для разных настроений</li>
+                        <li>Расписания и таймеры для автоматического включения/выключения</li>
+                        <li>Функция Away для имитации присутствия дома</li>
+                        <li>Совместимость с другими устройствами умного дома</li>
+                        <li>Энергоэффективные LED лампы (9 Вт, эквивалент 60 Вт)</li>
+                        <li>Поддержка технологии Zigbee</li>
+                        <li>Возможность расширения системы до 50 ламп</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="specifications">
+                <h2>Технические характеристики Philips Hue Starter Kit</h2>
+                
+                <table class="specs-table">
+                    <tr>
+                        <th>Основные параметры</th>
+                        <td>
+                            <strong>Модель:</strong> 915005736901<br>
+                            <strong>Набор:</strong> White and Color Ambiance Starter Kit<br>
+                            <strong>Год выпуска:</strong> 2022 (обновленная версия)<br>
+                            <strong>Гарантия:</strong> 36 месяцев<br>
+                            <strong>Тип:</strong> Стартовый набор умного освещения<br>
+                            <strong>Количество ламп:</strong> 3 шт.<br>
+                            <strong>Тип цоколя:</strong> E27 (стандартный)<br>
+                            <strong>Цвет корпуса:</strong> Белый
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Лампочки White and Color Ambiance</th>
+                        <td>
+                            <strong>Мощность:</strong> 9 Вт (эквивалент 60 Вт лампы накаливания)<br>
+                            <strong>Световой поток:</strong> 800 люмен<br>
+                            <strong>Цветовая температура:</strong> 2000-6500 К<br>
+                            <strong>Индекс цветопередачи:</strong> CRI >80<br>
+                            <strong>Количество цветов:</strong> 16 миллионов<br>
+                            <strong>Срок службы:</strong> 25 000 часов<br>
+                            <strong>Диаметр:</strong> 63 мм<br>
+                            <strong>Высота:</strong> 110 мм<br>
+                            <strong>Вес одной лампы:</strong> 165 г
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Мост Hue Bridge</th>
+                        <td>
+                            <strong>Назначение:</strong> Центр управления системой Hue<br>
+                            <strong>Подключение:</strong> Ethernet к роутеру<br>
+                            <strong>Беспроводная технология:</strong> Zigbee 3.0<br>
+                            <strong>Радиус действия:</strong> до 25 м в помещении<br>
+                            <strong>Поддержка устройств:</strong> до 50 ламп и аксессуаров<br>
+                            <strong>Питание:</strong> 5 В, 1 А (блок питания в комплекте)<br>
+                            <strong>Размеры:</strong> 80 × 80 × 25 мм<br>
+                            <strong>Индикация:</strong> 3 светодиода (питание, сеть, подключение)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Управление и совместимость</th>
+                        <td>
+                            <strong>Приложение:</strong> Philips Hue (iOS, Android)<br>
+                            <strong>Голосовые ассистенты:</strong> Amazon Alexa, Google Assistant, Apple Siri<br>
+                            <strong>Протоколы:</strong> Zigbee (между устройствами), Wi-Fi (через мост)<br>
+                            <strong>Удаленное управление:</strong> Из любой точки мира через интернет<br>
+                            <strong>Расписания:</strong> Ежедневные, еженедельные, по восходу/закату<br>
+                            <strong>Геозоны:</strong> Автоматическое включение при приближении к дому<br>
+                            <strong>Совместимость:</strong> IFTTT, Samsung SmartThings, Apple HomeKit
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Функции приложения</th>
+                        <td>
+                            <strong>Сцены:</strong> Предустановленные и пользовательские сцены освещения<br>
+                            <strong>Рутины:</strong> Автоматизации по времени или событиям<br>
+                            <strong>Таймеры:</strong> Отсрочка выключения, расписания сна<br>
+                            <strong>Группы:</strong> Объединение ламп по комнатам или зонам<br>
+                            <strong>Энергопотребление:</strong> Отслеживание использования энергии<br>
+                            <strong>Обновления:</strong> Автоматические обновления ПО<br>
+                            <strong>Гостевой доступ:</strong> Возможность предоставить доступ гостям
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Энергоэффективность и безопасность</th>
+                        <td>
+                            <strong>Энергопотребление:</strong> 9 Вт на лампу (всего 27 Вт для 3 ламп)<br>
+                            <strong>Экономия:</strong> до 85% по сравнению с лампами накаливания<br>
+                            <strong>Температура работы:</strong> от -20°C до +45°C<br>
+                            <strong>Класс защиты:</strong> IP20 (для внутреннего использования)<br>
+                            <strong>Безопасность:</strong> Нет УФ-излучения, нет мерцания<br>
+                            <strong>Сертификация:</strong> CE, RoHS, ENEC<br>
+                            <strong>Утилизация:</strong> Относится к категории WEEE
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Расширение системы</th>
+                        <td>
+                            <strong>Максимум устройств:</strong> до 50 на один мост<br>
+                            <strong>Дополнительные продукты:</strong> Лампы разных форм-факторов, световые ленты, бра<br>
+                            <strong>Аксессуары:</strong> Димпер-переключатели, датчики движения, пульты<br>
+                            <strong>Совместимость:</strong> Все продукты Philips Hue совместимы друг с другом<br>
+                            <strong>Мультирум:</strong> Синхронизация освещения по всему дому<br>
+                            <strong>Внешние сервисы:</strong> Интеграция с музыкой, фильмами, играми
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Требования к установке</th>
+                        <td>
+                            <strong>Интернет:</strong> Широкополосное подключение<br>
+                            <strong>Роутер:</strong> Свободный Ethernet порт для моста<br>
+                            <strong>Смартфон:</strong> iOS 12+ или Android 7.0+<br>
+                            <strong>Wi-Fi:</strong> 2.4 ГГц сеть (для удаленного доступа)<br>
+                            <strong>Приложение:</strong> Требуется учетная запись Philips Hue<br>
+                            <strong>Обновления:</strong> Рекомендуется последняя версия приложения
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Комплектация</th>
+                        <td>
+                            • 3 лампы Philips Hue White and Color Ambiance E27<br>
+                            • 1 мост Philips Hue Bridge<br>
+                            • Блок питания для моста<br>
+                            • Ethernet кабель для подключения моста<br>
+                            • Инструкция по быстрой установке<br>
+                            • Руководство пользователя<br>
+                            • Гарантийный талон на 36 месяцев<br>
+                            • Информация о безопасности
+                        </td>
+                    </tr>
+                </table>
+                
+                <div class="hue-feature" style="margin-top: 20px;">
+                    <h4 style="color: white;">Экосистема Philips Hue</h4>
+                    <p style="color: white;">
+                        <strong>Масштабируемость:</strong> от 3 ламп до 50+ устройств в системе<br>
+                        <strong>Совместимость:</strong> все продукты Hue работают вместе<br>
+                        <strong>Автоматизации:</strong> сложные сценарии с датчиками и аксессуарами<br>
+                        <strong>Интеграции:</strong> с кино, музыкой, играми и другими сервисами<br>
+                        <strong>Обновления:</strong> регулярные обновления функций через приложение
+                    </p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; padding: 20px; background-color: #f8f9fa; border-radius: 8px;">
+                <h3>Отзывы покупателей</h3>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★★</div>
+                    <strong>Мария, Москва:</strong><br>
+                    "Начала с этого набора — теперь уже 15 ламп по всей квартире. Цвета яркие и насыщенные, 
+                    белые оттенки от теплого свечи до холодного дневного. Автоматизации по расписанию экономят время. 
+                    Голосовое управление через Алису работает отлично."
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★★</div>
+                    <strong>Алексей, Санкт-Петербург:</strong><br>
+                    "Установка заняла 15 минут. Мост подключил к роутеру, лампы вкрутил в люстры — все само нашлось 
+                    в приложении. Функция Away полезна в отпуске — создает эффект присутствия. Экономия на электричестве заметна."
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★☆</div>
+                    <strong>Елена, Екатеринбург:</strong><br>
+                    "Качество освещения отличное, цвета действительно 16 миллионов. Приложение удобное, много готовых сцен. 
+                    Минус — для удаленного управления нужен постоянно включенный мост и интернет. Без моста управление только по Wi-Fi в пределах дома."
+                </div>
+            </div>
+            
+            <hr>
+            <p style="text-align:center; font-size:14px; color:#666;">
+                Официальный продукт Philips. Гарантия 36 месяцев. Цена действительна на 20.11.2024<br>
+                Консультация по умному освещению: 8-800-250-00-00
+            </p>
+        </td>
+
+        <!-- RIGHT COLUMN -->
+        <td class="right-col">
+            <div class="search-box">
+                <h3>ПОИСК</h3>
+                <form>
+                    <input type="text"><br>
+                    <input type="submit" value="искать">
+                </form>
+            </div>
+            
+            
+            <div style="margin-top:20px; padding:15px; background-color:#000000; color: white; border-radius:5px; border-left: 3px solid #00a8ff;">
+                <h4 style="margin-top:0; color:#00a8ff;">Спецпредложение</h4>
+                <p style="font-size: 14px;">При покупке Hue Starter Kit:</p>
+                <ul style="font-size: 13px; margin-left: 15px; padding-left: 0;">
+                    <li>Скидка 20% на Hue Lightstrip</li>
+                    <li>Бесплатный димпер-переключатель</li>
+                    <li>3 месяца подписки Hue Sync</li>
+                </ul>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#1a1a1a; color: white; border-radius:5px;">
+                <h4 style="margin-top:0; color:#00a8ff;">Технологии Philips Hue</h4>
+                <p style="font-size: 13px;">
+                    <strong>16 млн цветов:</strong> полный спектр освещения<br>
+                    <strong>Zigbee технология:</strong> стабильное соединение<br>
+                    <strong>Hue Bridge:</strong> центр управления экосистемой<br>
+                    <strong>Энергоэффективность:</strong> LED, до 85% экономии<br>
+                    <strong>Совместимость:</strong> все основные платформы умного дома
+                </p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="3" class="footer">
+            <div style="padding:8px 20px; text-align:center; font-size:14px;">
+                © DNS 2025 — Все права защищены
+            </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

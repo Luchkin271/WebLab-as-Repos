@@ -1,0 +1,556 @@
+<!-- Goods/product-samsung-s24.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Samsung Galaxy S24 Ultra — DNS</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .product-gallery {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .product-main-image {
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .product-thumbnails {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        
+        .thumbnail:hover {
+            border-color: #0054a6;
+        }
+        
+        .product-info {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .product-title {
+            color: #0054a6;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .product-rating {
+            margin-bottom: 20px;
+            color: #ffa000;
+            font-size: 18px;
+        }
+        
+        .product-price {
+            color: #e30613;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .product-description {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        
+        .product-actions {
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .buy-button {
+            background-color: #e30613;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .buy-button:hover {
+            background-color: #c90511;
+        }
+        
+        .cart-button {
+            background-color: #0054a6;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+        
+        .cart-button:hover {
+            background-color: #00478c;
+        }
+        
+        .specifications {
+            margin-top: 40px;
+        }
+        
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .specs-table th {
+            background-color: #f0f0f0;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            width: 30%;
+        }
+        
+        .specs-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+        
+        .specs-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .features-list {
+            columns: 2;
+            column-gap: 40px;
+            margin: 20px 0;
+        }
+        
+        .features-list li {
+            margin-bottom: 10px;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #0054a6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .availability {
+            background-color: #e8f5e8;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .warranty {
+            background-color: #e8f4fd;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .color-section {
+            margin: 15px 0;
+        }
+        
+        .color-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .color-options {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        
+        .color-option {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .color-circle {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 2px solid #ddd;
+            margin-bottom: 5px;
+        }
+        
+        .color-circle.selected {
+            border-color: #0054a6;
+            box-shadow: 0 0 0 2px rgba(0, 84, 166, 0.3);
+        }
+        
+        .color-name {
+            font-size: 11px;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .features-list {
+                columns: 1;
+            }
+            
+            .product-actions {
+                flex-direction: column;
+            }
+            
+            .buy-button, .cart-button {
+                width: 100%;
+            }
+            
+            .color-options {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+<table class="page" cellspacing="0" cellpadding="0">
+
+    <!-- HEADER -->
+    <tr class="header-row">
+        <td colspan="3">
+            <table class="header-inner" cellspacing="0" cellpadding="0">
+                <tr>
+                    <td class="logo"><img src="../Asset/DNS_logo.jpg" style="width: 60px; margin-left: 10px"></td>
+                    <td class="title">Samsung Galaxy S24 Ultra</td>
+                    <td class="login">
+                        <form action="#" class="login-form">
+                            <input type="text" placeholder="Логин"><br>
+                            <input type="password" placeholder="Пароль"><br>
+                            <input type="submit" value="Войти"> <a href="#">Регистрация</a>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+        </td>
+    </tr>
+
+    <!-- TOP MENU -->
+    <tr>
+        <td colspan="3" class="topmenu">
+            <a href="../index.html">Главная</a>
+            <a href="../info.html">О нас</a>
+            <a href="../catalog.html">Каталог</a>
+            <a href="../contacts.html">Контакты</a>
+        </td>
+    </tr>
+
+    <!-- LAYOUT MAIN -->
+    <tr class="main-row">
+
+        <!-- LEFT MENU -->
+        <td class="left-col">
+            <ul class="side-nav">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="../info.html">О нас</a></li>
+                <li><a href="../catalog.html">Каталог</a></li>
+                <li><a href="../contacts.html">Контакты</a></li>
+            </ul>
+        </td>
+
+        <!-- CONTENT -->
+        <td class="center-col">
+            <a href="../catalog.html" class="back-link">← Назад в каталог</a>
+            
+            <div class="product-container">
+                <div class="product-gallery">
+                    <img src="../Asset/Samsung%20Galaxy%20S24%20Ultra.jpg" alt="Samsung Galaxy S24 Ultra" class="product-main-image">
+                    <div class="product-thumbnails">
+                        <img src="../Asset/Samsung%20Galaxy%20S24%20Ultra.jpg" alt="S24 Ultra вид спереди" class="thumbnail">
+                    </div>
+                </div>
+                
+                <div class="product-info">
+                    <h1 class="product-title">Samsung Galaxy S24 Ultra</h1>
+                    <div class="product-rating">★★★★★ 4.9 (892 отзывов)</div>
+                    
+                    <div class="availability">
+                        <strong>✅ В наличии</strong> — Доставка сегодня или самовывоз сейчас
+                    </div>
+                    
+                    <div class="product-price">119 990 ₽</div>
+                    
+                    <div class="warranty">
+                        <strong>Гарантия 24 месяца</strong> — Официальная гарантия Samsung в России
+                    </div>
+                    
+                    <div class="product-description">
+                        Galaxy S24 Ultra — самый мощный флагман Samsung с камерой 200 МП, 
+                        процессором Snapdragon 8 Gen 3 и встроенным S-Pen. Инновационный 
+                        плоский дисплей и титановый корпус для максимальной прочности.
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="buy-button">Купить сейчас</button>
+                        <button class="cart-button">Добавить в корзину</button>
+                    </div>
+                    
+                    <h3>Ключевые особенности:</h3>
+                    <ul class="features-list">
+                        <li>Камера 200 МП с 100-кратным Space Zoom</li>
+                        <li>Процессор Snapdragon 8 Gen 3 для Galaxy</li>
+                        <li>Встроенный S-Pen для заметок и творчества</li>
+                        <li>Титановый корпус повышенной прочности</li>
+                        <li>Плоский дисплей Dynamic AMOLED 2X 6.8"</li>
+                        <li>ИИ-функции Galaxy AI для фотографий и текста</li>
+                        <li>Аккумулятор 5000 мАч с зарядкой 45 Вт</li>
+                        <li>Защита от воды и пыли IP68</li>
+                        <li>7 лет обновлений операционной системы</li>
+                        <li>Стереодинамики AKG с Dolby Atmos</li>
+                        <li>Технология охлаждения Vapor Chamber</li>
+                        <li>Поддержка Wi-Fi 7 и Bluetooth 5.3</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="specifications">
+                <h2>Технические характеристики</h2>
+                
+                <table class="specs-table">
+                    <tr>
+                        <th>Общие характеристики</th>
+                        <td>
+                            <strong>Модель:</strong> SM-S928B<br>
+                            <strong>Год выпуска:</strong> 2024<br>
+                            <strong>Доступные цвета:</strong> титановый черный, титановый серый, титановый коричневый, титановый желтый, титановый синий, титановый фиолетовый<br>
+                            <strong>Материал корпуса:</strong> титановый сплав Grade 4 + Armor Aluminum<br>
+                            <strong>Защитное стекло:</strong> Corning Gorilla Glass Armor<br>
+                            <strong>Вес:</strong> 232 грамма<br>
+                            <strong>Размеры:</strong> 162.3 × 79.0 × 8.6 мм<br>
+                            <strong>Сертификация:</strong> IP68 (водо- и пылезащита)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Экран</th>
+                        <td>
+                            <strong>Тип дисплея:</strong> Dynamic AMOLED 2X<br>
+                            <strong>Диагональ:</strong> 6.8 дюйма<br>
+                            <strong>Разрешение:</strong> 3120 × 1440 пикселей (QHD+)<br>
+                            <strong>Плотность пикселей:</strong> 505 ppi<br>
+                            <strong>Частота обновления:</strong> адаптивная 1-120 Гц<br>
+                            <strong>Максимальная яркость:</strong> 2600 нит<br>
+                            <strong>Соотношение сторон:</strong> 19.5:9<br>
+                            <strong>Особенности:</strong> HDR10+, Vision Booster, снижение синего света, плоская конструкция
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Процессор и память</th>
+                        <td>
+                            <strong>Процессор:</strong> Qualcomm Snapdragon 8 Gen 3 для Galaxy<br>
+                            <strong>Техпроцесс:</strong> 4 нм<br>
+                            <strong>Архитектура:</strong> 1×3.39 ГГц (Cortex-X4) + 3×3.1 ГГц (Cortex-A720) + 2×2.9 ГГц (Cortex-A720) + 2×2.2 ГГц (Cortex-A520)<br>
+                            <strong>Графический процессор:</strong> Adreno 750<br>
+                            <strong>Оперативная память:</strong> 12 ГБ LPDDR5X<br>
+                            <strong>Встроенная память:</strong> 256 ГБ UFS 4.0<br>
+                            <strong>Дополнительная память:</strong> виртуальная RAM Plus до 12 ГБ<br>
+                            <strong>Тип накопителя:</strong> несъемный
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Камеры</th>
+                        <td>
+                            <strong>Основная камера:</strong> 200 МП, f/1.7, OIS, Laser AF, размер пикселя 0.6 мкм<br>
+                            <strong>Телефото (5x):</strong> 50 МП, f/3.4, OIS, 5-кратный оптический зум<br>
+                            <strong>Телефото (3x):</strong> 10 МП, f/2.4, OIS, 3-кратный оптический зум<br>
+                            <strong>Сверхширокоугольная:</strong> 12 МП, f/2.2, 120°<br>
+                            <strong>Фронтальная камера:</strong> 12 МП, f/2.2, Dual Pixel AF<br>
+                            <strong>Оптический зум:</strong> 3x и 5x<br>
+                            <strong>Гибридный зум:</strong> 10x<br>
+                            <strong>Цифровой зум:</strong> до 100x (Space Zoom)<br>
+                            <strong>Запись видео:</strong> 8K@30fps, 4K@120fps, Super Slow-mo 960fps<br>
+                            <strong>Особенности:</strong> Super HDR, Expert RAW, Director's View, Nightography
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Аккумулятор и зарядка</th>
+                        <td>
+                            <strong>Емкость:</strong> 5000 мАч<br>
+                            <strong>Тип аккумулятора:</strong> литий-полимерный, несъемный<br>
+                            <strong>Проводная зарядка:</strong> 45 Вт Super Fast Charging 2.0<br>
+                            <strong>Беспроводная зарядка:</strong> 15 Вт (Qi/PMA стандарт)<br>
+                            <strong>Обратная беспроводная зарядка:</strong> 4.5 Вт (Wireless PowerShare)<br>
+                            <strong>Время зарядки:</strong> до 65% за 30 минут<br>
+                            <strong>Разъем:</strong> USB Type-C 3.2<br>
+                            <strong>Время работы:</strong> до 29 часов разговора, до 18 часов видео, до 85 часов аудио
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Связь и интерфейсы</th>
+                        <td>
+                            <strong>Сетевые технологии:</strong> 5G (ммВолна + Sub-6), LTE Cat.20, 3G, 2G<br>
+                            <strong>Wi‑Fi:</strong> Wi-Fi 7 (802.11be), Wi-Fi 6E, Wi-Fi Direct<br>
+                            <strong>Bluetooth:</strong> 5.3 с поддержкой LE Audio<br>
+                            <strong>Навигация:</strong> GPS, ГЛОНАСС, BeiDou, Galileo, QZSS<br>
+                            <strong>NFC:</strong> Да<br>
+                            <strong>UWB:</strong> Да (Ultra Wideband)<br>
+                            <strong>Датчик отпечатков:</strong> ультразвуковой, под экраном<br>
+                            <strong>Сим-карты:</strong> Dual SIM (nano-SIM + eSIM или nano-SIM + nano-SIM)<br>
+                            <strong>Аудиоразъем:</strong> отсутствует (переходник в комплекте)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Дополнительные функции</th>
+                        <td>
+                            <strong>S-Pen:</strong> встроенный, задержка 2.8 мс, 4096 уровней нажатия<br>
+                            <strong>Galaxy AI:</strong> Circle to Search, Live Translate, Note Assist, Chat Assist<br>
+                            <strong>Безопасность:</strong> Samsung Knox, Secure Folder, защита данных<br>
+                            <strong>Аудио:</strong> стереодинамики AKG, Dolby Atmos, 32-битный/384 кГц<br>
+                            <strong>Операционная система:</strong> Android 14 с One UI 6.1<br>
+                            <strong>Гарантия обновлений:</strong> 7 лет обновлений ОС и безопасности<br>
+                            <strong>Охлаждение:</strong> углеродная тепловая трубка + графеновая пленка
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Комплектация</th>
+                        <td>
+                            <strong>В коробке:</strong><br>
+                            • Смартфон Samsung Galaxy S24 Ultra<br>
+                            • S-Pen (встроенный в устройство)<br>
+                            • Кабель USB Type-C на USB Type-C<br>
+                            • Инструмент для извлечения SIM-лотка<br>
+                            • Руководство пользователя и документация<br>
+                            • Гарантийный талон на 24 месяца<br><br>
+                            <strong>Не входит в комплект:</strong> адаптер питания (приобретается отдельно)
+                        </td>
+                    </tr>
+                </table>
+                
+                <div class="warranty" style="margin-top: 20px;">
+                    <h4>Гарантийные условия Samsung</h4>
+                    <p>
+                        <strong>• Срок гарантии:</strong> 24 месяца с даты покупки<br>
+                        <strong>• Сервисное обслуживание:</strong> 120+ авторизованных сервисных центров по России<br>
+                        <strong>• Расширенная гарантия:</strong> Samsung Care+ доступна для покупки<br>
+                        <strong>• Обновления ПО:</strong> 7 лет обновлений операционной системы и безопасности<br>
+                        <strong>• Техническая поддержка:</strong> круглосуточная горячая линия Samsung
+                    </p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; padding: 20px; background-color: #f8f9fa; border-radius: 8px;">
+                <h3>Отзывы покупателей</h3>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★★</div>
+                    <strong>Михаил, Москва:</strong><br>
+                    "Камера 200 МП — это невероятно! Снимки получаются детализированными даже при 
+                    сильном зуме. S-Pen очень удобен для заметок. Титановый корпус действительно 
+                    ощущается прочнее. Пользуюсь месяц — нареканий нет."
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★★</div>
+                    <strong>Елена, Новосибирск:</strong><br>
+                    "Пользуюсь 2 недели. Батарея держит 1.5-2 дня при умеренном использовании. 
+                    Экран просто потрясающий — яркий и плавный. ИИ-функции переводчика очень 
+                    выручают в путешествиях. Рекомендую!"
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <div style="color: #ffa000; font-size: 16px; margin-bottom: 5px;">★★★★☆</div>
+                    <strong>Александр, Казань:</strong><br>
+                    "Отличный флагман! Производительность на высоте, игры идут на максималках. 
+                    Единственный минус — довольно тяжелый (232 г). Но к этому быстро привыкаешь. 
+                    Качество сборки отличное."
+                </div>
+            </div>
+            
+            <hr>
+            <p style="text-align:center; font-size:14px; color:#666;">
+                Официальный продукт Samsung. Гарантия 24 месяца. Цена действительна на 20.11.2024<br>
+                Есть вопросы? Звоните: 8-800-250-00-00 (бесплатно по России)
+            </p>
+        </td>
+
+        <!-- RIGHT COLUMN -->
+        <td class="right-col">
+            <div class="search-box">
+                <h3>ПОИСК</h3>
+                <form>
+                    <input type="text"><br>
+                    <input type="submit" value="искать">
+                </form>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#f8f9fa; border-radius:5px;">
+                <h4 style="margin-top:0; color:#0054a6;">Похожие товары</h4>
+                <div style="margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid #ddd;">
+                    <strong><a href="Apple%2520iPhone%252015%2520128GB.html" style="color: #0054a6; text-decoration: none;">iPhone 15 Pro Max</a></strong><br>
+                    <span style="font-size: 12px; color: #e30613;">От 129 990 ₽</span><br>
+                    <span style="font-size: 11px; color: #666;">Титан, камера 48 МП, A17 Pro</span>
+                </div>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#e8f5e8; border-radius:5px;">
+                <h4 style="margin-top:0; color:#2e7d32;">Специальное предложение</h4>
+                <p style="font-size: 14px;">При покупке Galaxy S24 Ultra:</p>
+                <ul style="font-size: 13px; margin-left: 15px; padding-left: 0;">
+                    <li>Бесплатный оригинальный чехол Samsung</li>
+                    <li>Защитное стекло в подарок</li>
+                    <li>Скидка 15% на Galaxy Watch 6</li>
+                    <li>Рассрочка 0% на 24 месяца</li>
+                    <li>Бесплатная доставка и установка</li>
+                    <li>Бонусные баллы на счет DNS</li>
+                </ul>
+                <div style="text-align: center; margin-top: 10px;">
+                    <span style="font-size: 11px; color: #666;">Акция действует до 30.11.2024</span>
+                </div>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#fff8e1; border-radius:5px; border-left: 3px solid #0054a6;">
+                <h4 style="margin-top:0; color:#0054a6;">Информация о доставке</h4>
+                <p style="font-size: 13px;">
+                    <strong>Самовывоз:</strong> сегодня из 25 магазинов Москвы<br>
+                    <strong>Курьерская доставка:</strong> завтра в пределах МКАД<br>
+                    <strong>Почтовая доставка:</strong> 2-5 дней по России<br>
+                    <strong>Оплата:</strong> картой, наличными, рассрочка<br>
+                    <strong>Возврат:</strong> 14 дней с момента покупки
+                </p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="3" class="footer">
+            <div style="padding:8px 20px; text-align:center; font-size:14px;">
+                © DNS 2025 — Все права защищены<br>
+                <a href="../privacy.html" style="color: #fff; text-decoration: none;">Политика конфиденциальности</a>
+            </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>

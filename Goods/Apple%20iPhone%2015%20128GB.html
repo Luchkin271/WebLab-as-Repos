@@ -1,0 +1,492 @@
+<!-- Goods/product-iphone15.html -->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Apple iPhone 15 128GB — DNS</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .product-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .product-gallery {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .product-main-image {
+            width: 100%;
+            max-width: 400px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .product-thumbnails {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        
+        .thumbnail {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: border-color 0.3s;
+        }
+        
+        .thumbnail:hover {
+            border-color: #0054a6;
+        }
+        
+        .product-info {
+            flex: 2;
+            min-width: 300px;
+        }
+        
+        .product-title {
+            color: #0054a6;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .product-rating {
+            margin-bottom: 20px;
+            color: #ffa000;
+            font-size: 18px;
+        }
+        
+        .product-price {
+            color: #e30613;
+            font-size: 32px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+        
+        .product-description {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        
+        .product-actions {
+            margin: 30px 0;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .buy-button {
+            background-color: #e30613;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .buy-button:hover {
+            background-color: #c90511;
+        }
+        
+        .cart-button {
+            background-color: #0054a6;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 4px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .cart-button:hover {
+            background-color: #00478c;
+        }
+        
+        .specifications {
+            margin-top: 40px;
+        }
+        
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        .specs-table th {
+            background-color: #f0f0f0;
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+            width: 30%;
+        }
+        
+        .specs-table td {
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+        
+        .specs-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        
+        .features-list {
+            columns: 2;
+            column-gap: 40px;
+            margin: 20px 0;
+        }
+        
+        .features-list li {
+            margin-bottom: 10px;
+            break-inside: avoid;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #0054a6;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        
+        .availability {
+            background-color: #e8f5e8;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #4caf50;
+        }
+        
+        .warranty {
+            background-color: #e8f4fd;
+            padding: 10px 15px;
+            border-radius: 4px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2196f3;
+        }
+        
+        @media (max-width: 768px) {
+            .features-list {
+                columns: 1;
+            }
+            
+            .product-actions {
+                flex-direction: column;
+            }
+            
+            .buy-button, .cart-button {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+<table class="page" cellspacing="0" cellpadding="0">
+
+    <!-- HEADER -->
+    <tr class="header-row">
+        <td colspan="3">
+            <table class="header-inner" cellspacing="0" cellpadding="0">
+                <tr>
+                    <td class="logo"><img src="Asset/DNS_logo.jpg" style="width: 60px; margin-left: 10px"></td>
+                    <td class="title">Apple iPhone 15 128GB</td>
+                    <td class="login">
+                        <form action="#" class="login-form">
+                            <input type="text" placeholder="Логин"><br>
+                            <input type="password" placeholder="Пароль"><br>
+                            <input type="submit" value="Войти"> <a href="#">Регистрация</a>
+                        </form>
+                    </td>
+                </tr>
+            </table>
+            <hr>
+        </td>
+    </tr>
+
+    <!-- TOP MENU -->
+    <tr>
+        <td colspan="3" class="topmenu">
+            <a href="../index.html">Главная</a>
+            <a href="../info.html">О нас</a>
+            <a href="../catalog.html">Каталог</a>
+            <a href="../contacts.html">Контакты</a>
+        </td>
+    </tr>
+
+    <!-- LAYOUT MAIN -->
+    <tr class="main-row">
+
+        <!-- LEFT MENU -->
+        <td class="left-col">
+            <ul class="side-nav">
+                <li><a href="../index.html">Главная</a></li>
+                <li><a href="../info.html">О нас</a></li>
+                <li><a href="../catalog.html">Каталог</a></li>
+                <li><a href="../contacts.html">Контакты</a></li>
+            </ul>
+        </td>
+
+        <!-- CONTENT -->
+        <td class="center-col">
+            <a href="../catalog.html" class="back-link">← Назад в каталог</a>
+            
+            <div class="product-container">
+                <div class="product-gallery">
+                    <img src="../Asset/Apple%20iPhone%2015%20128GB.jpg" alt="Apple iPhone 15" class="product-main-image" id="main-image">
+                    <div class="product-thumbnails">
+                        <img src="../Asset/Apple%20iPhone%2015%20128GB.jpg" alt="iPhone 15 вид спереди" class="thumbnail" onclick="changeImage(this.src)">
+                    </div>
+                </div>
+                
+                <div class="product-info">
+                    <h1 class="product-title">Apple iPhone 15 128GB</h1>
+                    <div class="product-rating">★★★★★ 4.8 (1247 отзывов)</div>
+                    
+                    <div class="availability">
+                        <strong>✅ В наличии</strong> — Доставка завтра или самовывоз сегодня
+                    </div>
+                    
+                    <div class="product-price">89 990 ₽</div>
+                    
+                    <div class="warranty">
+                        <strong>Гарантия 12 месяцев</strong> — Официальная гарантия Apple в России
+                    </div>
+                    
+                    <div class="product-description">
+                        iPhone 15 — это новый стандарт смартфонов с динамическим островом, 
+                        48-мегапиксельной основной камерой и процессором A16 Bionic. 
+                        Теперь с USB-C для быстрой зарядки и передачи данных.
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="buy-button">Купить сейчас</button>
+                        <button class="cart-button">Добавить в корзину</button>
+                    </div>
+                    
+                    <h3>Ключевые особенности:</h3>
+                    <ul class="features-list">
+                        <li>Динамический остров — инновационный способ взаимодействия</li>
+                        <li>Основная камера 48 Мп с улучшенной стабилизацией</li>
+                        <li>Процессор A16 Bionic — самый быстрый в смартфонах</li>
+                        <li>Дисплей Super Retina XDR 6.1" с технологией Ceramic Shield</li>
+                        <li>Защита от воды и пыли по стандарту IP68</li>
+                        <li>Новый интерфейс USB-C с быстрой зарядкой</li>
+                        <li>Аккумулятор на весь день работы</li>
+                        <li>iOS 17 с новыми возможностями</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="specifications">
+                <h2>Технические характеристики</h2>
+                
+                <table class="specs-table">
+                    <tr>
+                        <th>Общие характеристики</th>
+                        <td>
+                            Модель: iPhone 15<br>
+                            Год выпуска: 2023<br>
+                            Цвета: черный, синий, зеленый, желтый, розовый<br>
+                            Материал корпуса: алюминий с матовым покрытием<br>
+                            Вес: 171 г<br>
+                            Размеры: 147.6 × 71.6 × 7.8 мм
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Экран</th>
+                        <td>
+                            Тип: Super Retina XDR OLED<br>
+                            Диагональ: 6.1 дюйма<br>
+                            Разрешение: 2556 × 1179 пикселей<br>
+                            Плотность пикселей: 460 ppi<br>
+                            Частота обновления: 60 Гц<br>
+                            Яркость: 2000 нит (пиковая)<br>
+                            Технология: True Tone, Haptic Touch
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Процессор и память</th>
+                        <td>
+                            Процессор: Apple A16 Bionic (4 нм)<br>
+                            Ядра: 6 (2 высокопроизводительных + 4 энергоэффективных)<br>
+                            Графический процессор: Apple GPU (5 ядер)<br>
+                            Нейропроцессор: 16-ядерный Neural Engine<br>
+                            Оперативная память: 6 ГБ LPDDR5<br>
+                            Встроенная память: 128 ГБ NVMe<br>
+                            Тип памяти: UFS 3.1
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Камеры</th>
+                        <td>
+                            Основная камера: 48 Мп, f/1.6, OIS<br>
+                            Сверхширокоугольная: 12 Мп, f/2.4, 120°<br>
+                            Фронтальная камера: 12 Мп, f/1.9<br>
+                            Оптический зум: 2x<br>
+                            Цифровой зум: до 5x<br>
+                            Ночной режим: Да<br>
+                            Режим портрета: Да<br>
+                            Запись видео: 4K@60fps, HDR Dolby Vision<br>
+                            Форматы фото: HEIF, JPEG
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Аккумулятор и зарядка</th>
+                        <td>
+                            Емкость: 3349 мАч<br>
+                            Тип: литий-ионный<br>
+                            Время работы в режиме разговора: до 20 часов<br>
+                            Время работы в интернете: до 16 часов<br>
+                            Проводная зарядка: 20 Вт (до 50% за 30 мин)<br>
+                            Беспроводная зарядка: MagSafe 15 Вт, Qi 7.5 Вт<br>
+                            Разъем: USB-C 2.0<br>
+                            Быстрая зарядка: Да
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Связь и интерфейсы</th>
+                        <td>
+                            Сети: 5G (Sub‑6 ГГц), LTE, WCDMA, GSM<br>
+                            Wi‑Fi: 802.11ax Wi‑Fi 6<br>
+                            Bluetooth: 5.3<br>
+                            Навигация: GPS, GLONASS, Galileo, QZSS, BeiDou<br>
+                            Беспроводные интерфейсы: NFC, UWB<br>
+                            Датчики: Face ID, LiDAR, акселерометр, гироскоп, компас, барометр<br>
+                            Сим-карта: eSIM + nano‑SIM (двойная)
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Защита и безопасность</th>
+                        <td>
+                            Степень защиты: IP68 (до 6 м глубины на 30 мин)<br>
+                            Экран: Ceramic Shield<br>
+                            Операционная система: iOS 17<br>
+                            Безопасность: Face ID, шифрование данных<br>
+                            Аудио: Spatial Audio, Dolby Atmos<br>
+                            Динамики: стерео
+                        </td>
+                    </tr>
+                    <tr>
+                        <th>Дополнительно</th>
+                        <td>
+                            Аудиоформаты: AAC, MP3, Apple Lossless, FLAC<br>
+                            Видеоформаты: HEVC, H.264, MPEG-4<br>
+                            Поддержка кодеков: H.265, VP9<br>
+                            Вибрационный мотор: Taptic Engine<br>
+                            Сертификация: CE, EAC, RoHS
+                        </td>
+                    </tr>
+                </table>
+                
+                <h3>Комплектация</h3>
+                <ul>
+                    <li>Смартфон iPhone 15</li>
+                    <li>Кабель USB-C на USB-C (1 м)</li>
+                    <li>Инструкция и документация</li>
+                    <li>Скребок для извлечения SIM-лотка</li>
+                    <li>Наклейки Apple</li>
+                    <li>Гарантийный талон</li>
+                </ul>
+                
+                <div class="warranty" style="margin-top: 20px;">
+                    <strong>Гарантийные условия:</strong><br>
+                    • Официальная гарантия Apple — 12 месяцев<br>
+                    • Обслуживание в авторизованных сервисных центрах<br>
+                    • Расширенная гарантия доступна за дополнительную плату
+                </div>
+            </div>
+            
+            <div style="margin-top: 40px; padding: 20px; background-color: #f8f9fa; border-radius: 8px;">
+                <h3>Отзывы покупателей</h3>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <strong>Анна, Москва:</strong> ★★★★★<br>
+                    "Отличный телефон! Камера просто супер, особенно в ночное время. 
+                    Батареи хватает на целый день активного использования. Динамический остров — удобная фишка!"
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <strong>Дмитрий, Санкт-Петербург:</strong> ★★★★☆<br>
+                    "Перешел с Android на iPhone 15. Очень доволен плавностью работы и экосистемой Apple. 
+                    Единственное — хотелось бы больше памяти. В целом отличный смартфон!"
+                </div>
+                <div style="margin: 15px 0; padding: 15px; background-color: white; border-radius: 5px;">
+                    <strong>Ольга, Екатеринбург:</strong> ★★★★★<br>
+                    "Покупала как подарок. Именинник в восторге! Качество сборки на высоте, 
+                    фото получаются профессиональными. Доставка была быстрой."
+                </div>
+            </div>
+            
+            <hr>
+            <p style="text-align:center; font-size:14px; color:#666;">
+                Официальный продукт Apple. Гарантия 12 месяцев. Цена действительна на 20.11.2024<br>
+                Есть вопросы? Звоните: 8-800-250-00-00
+            </p>
+        </td>
+
+        <!-- RIGHT COLUMN -->
+        <td class="right-col">
+            <div class="search-box">
+                <h3>ПОИСК</h3>
+                <form>
+                    <input type="text"><br>
+                    <input type="submit" value="искать">
+                </form>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#e8f5e8; border-radius:5px;">
+                <h4 style="margin-top:0; color:#2e7d32;">Акции и предложения</h4>
+                <p>При покупке iPhone 15 получите:</p>
+                <ul style="font-size: 13px;">
+                    <li>Защитное стекло в подарок</li>
+                    <li>Скидка 10% на чехлы Apple</li>
+                    <li>Рассрочка 0% на 12 месяцев</li>
+                    <li>Бесплатная доставка</li>
+                    <li>Бонусные баллы DNS</li>
+                </ul>
+                <button style="width: 100%; padding: 10px; background-color: #2e7d32; color: white; border: none; border-radius: 4px; margin-top: 10px;">
+                    Участвовать в акции
+                </button>
+            </div>
+            
+            <div style="margin-top:20px; padding:15px; background-color:#fff8e1; border-radius:5px; border-left: 3px solid #ffa000;">
+                <h4 style="margin-top:0; color:#e30613;">Важно знать</h4>
+                <p style="font-size: 13px;">
+                    <strong>Самовывоз:</strong> доступен сегодня из 15 магазинов Москвы<br>
+                    <strong>Доставка:</strong> завтра в пределах МКАД<br>
+                    <strong>Оплата:</strong> картой, наличными, рассрочка<br>
+                    <strong>Возврат:</strong> 14 дней с момента покупки
+                </p>
+            </div>
+        </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="3" class="footer">
+            <div style="padding:8px 20px; text-align:center; font-size:14px;">
+                © DNS 2025 — Все права защищены<br>
+                <a href="../privacy.html" style="color: #fff; text-decoration: none;">Политика конфиденциальности</a> | 
+                <a href="../terms.html" style="color: #fff; text-decoration: none;">Условия использования</a>
+            </div>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
